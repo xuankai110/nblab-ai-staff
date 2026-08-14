@@ -1,0 +1,10 @@
+# 密钥绝不入库
+.env
+*.env
+!.env.example
+__pycache__/
+*.pyc
+# 生成物
+out/
+*.mp4
+*.mkv
